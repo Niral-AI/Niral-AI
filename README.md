@@ -17,12 +17,12 @@ Engineering leader with 16+ years of experience building and modernizing mission
 | :--- | :--- | :--- | :--- |
 | **RegVerity** *(Local MVP)* | Regulatory AI & Audit QA | Python, Local LLM, Deterministic Verification Gates | Offline/on-premise banking regulatory audit & challenge platform covering Basel 3.1, CCR, SA-CCR, RWA, and COREP. |
 | **[RLASA Research Assistant](https://huggingface.co/spaces/Niral-AI/rlasa-research-assistant)** | LLM & Academic Retrieval | Python, OpenAlex API, LLMs, HF Spaces | End-to-end research assistant that retrieves, filters, and summarizes academic literature. |
-| **[NewsFindr](https://github.com/Niral-AI/NewsFindr)** | Agentic AI | Python, ReAct, SQL Agents, DuckDuckGo | Multi-agent news retrieval and summarization system combining live web search with structured SQL querying. |
-| **[Tourism Package MLOps](https://github.com/Niral-AI/YOUR-REPO)** | End-to-End MLOps | Python, Docker, Streamlit, GitHub Actions | Automated training, containerization, and CI/CD deployment pipeline for predictive modeling. |
-| **[SuperKart Forecasting](https://huggingface.co/spaces/Niral-AI/superkart-sales-ui)** | Forecasting & Deployment | Scikit-learn (Random Forest), Flask, Docker, Streamlit | Retail sales forecasting engine deployed as a containerized microservice and interactive web app. |
-| **[HelmNet](https://github.com/Niral-AI/YOUR-REPO)** | Computer Vision | Python, CNN, VGG-16 | Deep learning image classification pipeline for automated safety helmet detection. |
-| **[Medical RAG Assistant](https://github.com/Niral-AI/YOUR-REPO)** | Local RAG | Python, ChromaDB, Quantized LLMs | Privacy-preserving retrieval-augmented generation prototype running on local quantized models. |
-| **[ReneWind Failure Prediction](https://github.com/Niral-AI/YOUR-REPO)** | Predictive Maintenance | Python, Neural Networks | Deep learning model built to predict wind turbine generator failures from sensor telemetry. |
+| **[NewsFindr](https://github.com/Niral-AI/AI-ML-Projects/tree/main/GENAI_Project)** | Agentic AI | Python, ReAct, SQL Agents, DuckDuckGo | Multi-agent news retrieval and summarization system combining live web search with structured SQL querying. |
+| **[Tourism Package MLOps](https://github.com/Niral-AI/AI-ML-Projects/tree/main/MLOPS_Project)** | End-to-End MLOps | Python, Docker, Streamlit, GitHub Actions | Automated training, containerization, and CI/CD deployment pipeline for predictive modeling. |
+| **[SuperKart Forecasting](https://github.com/Niral-AI/AI-ML-Projects/tree/main/Model_Project)** | Forecasting & Deployment | Scikit-learn (Random Forest), Flask, Docker, Streamlit | Retail sales forecasting engine deployed as a containerized microservice and interactive web app. |
+| **[HelmNet](https://github.com/Niral-AI/AI-ML-Projects/tree/main/ICV_Project)** | Computer Vision | Python, CNN, VGG-16 | Deep learning image classification pipeline for automated safety helmet detection. |
+| **[Medical RAG Assistant](https://github.com/Niral-AI/AI-ML-Projects/tree/main/NLP_Project)** | Local RAG | Python, ChromaDB, Quantized LLMs | Privacy-preserving retrieval-augmented generation prototype running on local quantized models. |
+| **[ReneWind Failure Prediction](https://github.com/Niral-AI/AI-ML-Projects/tree/main/Neural%20Networks)** | Predictive Maintenance | Python, Neural Networks | Deep learning model built to predict wind turbine generator failures from sensor telemetry. |
 
 ---
 
