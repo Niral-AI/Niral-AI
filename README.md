@@ -15,7 +15,7 @@ Engineering leader with 16+ years of experience building and modernizing mission
 
 | Project | Focus Area | Tech Stack | Highlights |
 | :--- | :--- | :--- | :--- |
-| **[RegVerity](https://github.com/Niral-AI/regverity_mvp)** | Regulatory AI & Audit QA | Python, Deterministic Verification Gates | Offline/on-premise banking regulatory audit & challenge platform covering Basel 3.1, CCR, SA-CCR, RWA, and COREP. |
+| *| **RegVerity** *(Local MVP)* | Regulatory AI & Audit QA | Python, Local LLM, Deterministic Verification Gates | Offline/on-premise banking regulatory audit & challenge platform covering Basel 3.1, CCR, SA-CCR, RWA, and COREP. |
 | **[RLASA Research Assistant](https://huggingface.co/spaces/Niral-AI/rlasa-research-assistant)** | LLM & Academic Retrieval | Python, OpenAlex API, LLMs, HF Spaces | End-to-end research assistant that retrieves, filters, and summarizes academic literature. |
 | **[NewsFindr](https://github.com/Niral-AI/NewsFindr)** | Agentic AI | Python, ReAct, SQL Agents, DuckDuckGo | Multi-agent news retrieval and summarization system combining live web search with structured SQL querying. |
 | **[Tourism Package MLOps](https://github.com/Niral-AI/YOUR-REPO)** | End-to-End MLOps | Python, Docker, Streamlit, GitHub Actions | Automated training, containerization, and CI/CD deployment pipeline for predictive modeling. |
