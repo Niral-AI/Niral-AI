@@ -60,9 +60,3 @@ Engineering leader with 16+ years of experience building and modernizing mission
 * **Certifications:** Certified ScrumMaster (CSM) · Python Basics · Python Functions, Files, and Dictionaries
 
 ---
-
-### 📊 GitHub Activity
-
-### 📊 GitHub Activity
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Niral-AI&theme=tokyonight&hide_border=true)
