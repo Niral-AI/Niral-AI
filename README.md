@@ -63,4 +63,6 @@ Engineering leader with 16+ years of experience building and modernizing mission
 
 ### 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Niral-AI&show_icons=true&theme=tokyonight&hide_border=true)
+### 📊 GitHub Activity
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Niral-AI&theme=tokyonight&hide_border=true)
